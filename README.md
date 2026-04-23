@@ -1,6 +1,7 @@
 # Voron PMU
 
 ![PMU](assets/voron-pmu-1.0.0.png)
+![PMU](assets/pmu-installed.png)
 
 ## The problem
 
